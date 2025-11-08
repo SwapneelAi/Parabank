@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationExerciseSuite" parallel="none">
+    
+    <!-- Registration Test -->
+    <test name="RegistrationTest" preserve-order="true">
+        <parameter name="fname" value="Peter"/>
+        <parameter name="lname" value="Parker"/>
+        <parameter name="address" value="New York"/>
+        <parameter name="city" value="London"/>
+        <parameter name="state" value="Amsterdam"/>
+        <parameter name="zip" value="411001"/>
+        <parameter name="phone" value="9876543210"/>
+        <parameter name="ssn" value="12345"/>
+        <parameter name="uname" value="batman"/>
+        <parameter name="pass" value="man@123"/>
+        <classes>
+            <class name="tests.RegistrationTest"/>
+        </classes>
+    </test>
+
+    <!-- Login and Logout Test -->
+    <test name="LoginLogoutTest" preserve-order="true">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+    
+     <!-- Fund Transfer Test -->
+    <test name="FundTransferTest" preserve-order="true">
+        <classes>
+            <class name="tests.FundTransferTest"/>
+        </classes>
+    </test>
+    
+      <!-- Loan Application Test -->
+    <test name="LoanApplicationTest" preserve-order="true">
+        <classes>
+            <class name="tests.LoanApplicationTest"/>
+        </classes>
+    </test>
+    
+    <!-- Profile Update Test -->
+    <test name="ProfileUpdateTest" preserve-order="true">
+        <classes>
+            <class name="tests.ProfileUpdateTest"/>
+        </classes>
+    </test>
+
+</suite>
